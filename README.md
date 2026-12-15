@@ -54,4 +54,4 @@ BCA | IIMT University
 
 ---
 
-Built with ❤️ for the IIMT community.
+Built with  for the IIMT community.
