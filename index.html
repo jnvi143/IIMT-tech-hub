@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IIMT Tech Hub | Bharat Uday 3.0, Events &amp; Hackathons</title>
+<meta name="description" content="Technical events, workshops, innovation fests and developer community activities at IIMT University, Meerut.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#home"><span class="mark">&lt;/&gt;</span> IIMT <b>Tech Hub</b></a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+    <nav id="menu">
+      <a href="#home">Bharat Uday</a>
+      <a href="#details">Event Guide</a>
+      <a href="#upcoming">Upcoming</a>
+      <a href="#past">Past</a>
+      <a href="#explore">Search</a>
+      <a href="#community">Community</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="pill"><span class="dot"></span> Featured Event · <span id="buStatus">IIMT University, Meerut</span></p>
+      <h1>Bharat Uday <em>3.0</em></h1>
+      <p class="fest">Innovation &amp; Project Fest 2K26</p>
+      <p class="hindi" lang="hi">नई सोच, नया आविष्कार – विकसित भारत का यही आधार!</p>
+      <p class="tag">Innovate Today, Impact Tomorrow.</p>
+      <ul class="facts">
+        <li><small>Date</small>9 December 2026</li>
+        <li><small>Time</small>9:30 AM onwards</li>
+        <li><small>Venue</small>HM Ground, IIMT University, Meerut</li>
+      </ul>
+      <div class="count" id="heroCount" role="timer" aria-label="Time until Bharat Uday 3.0"></div>
+      <div class="actions" id="heroActions"></div>
+      <p class="org">Organised by the School of Engineering &amp; Technology and the School of Computer Science &amp; Applications</p>
+    </div>
+    <button class="poster" data-open="bharat-uday" aria-label="View Bharat Uday 3.0 details">
+      <img src="assets/bharat-uday.jpg" alt="Bharat Uday 3.0 official event poster" width="523" height="737">
+    </button>
+  </div>
+  <div class="tricolour"></div>
+</section>
+
+<section class="sec" id="details">
+  <div class="wrap">
+    <p class="eyebrow">Bharat Uday 3.0</p>
+    <h2>Pick a theme. Build a prototype. Show it.</h2>
+    <div class="themes" id="themes"></div>
+    <div class="info">
+      <article class="panel"><h3>Participation rules</h3><ul class="ticks" id="rules"></ul></article>
+      <article class="panel"><h3>Submission rules</h3><ul class="ticks" id="submission"></ul></article>
+      <article class="panel fees"><h3>Registration fees <small>per team</small></h3><div id="fees"></div></article>
+      <article class="panel"><h3>Judging parameters</h3><ul class="chips" id="judging"></ul><p class="prize">🏆 Attractive prizes to be won</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="upcoming">
+  <div class="wrap">
+    <p class="eyebrow">What's next</p>
+    <h2>Upcoming Events</h2>
+    <div class="grid" id="upcomingGrid"></div>
+  </div>
+</section>
+
+<section class="sec" id="past">
+  <div class="wrap">
+    <p class="eyebrow">Archive</p>
+    <h2>Past Events &amp; Highlights</h2>
+    <div class="grid" id="pastGrid"></div>
+  </div>
+</section>
+
+<section class="sec alt" id="explore">
+  <div class="wrap">
+    <p class="eyebrow">Find your event</p>
+    <h2>Search &amp; Filter</h2>
+    <label class="search"><span class="sr">Search events by name</span>
+      <input type="search" id="search" placeholder="Search events by name…" autocomplete="off"></label>
+    <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+    <p class="result" id="resultCount" aria-live="polite"></p>
+    <div class="grid" id="resultGrid"></div>
+  </div>
+</section>
+
+<section class="sec" id="community">
+  <div class="wrap">
+    <p class="eyebrow">Beyond events</p>
+    <h2>Community &amp; Opportunities</h2>
+    <div class="duo">
+      <article class="high">
+        <span class="badge">Student Community Highlight</span>
+        <h3>Google Student Ambassador 2026 (Semester 2)</h3>
+        <p>Selected after successfully clearing the psychometric assessment, with a focus on AI awareness and building a stronger campus tech community.</p>
+        <a class="btn ghost" href="https://lnkd.in/p/gAHgSEY4" target="_blank" rel="noopener noreferrer">View LinkedIn post ↗</a>
+      </article>
+      <article class="high phnk">
+        <span class="badge">Opportunity · AI Platform</span>
+        <h3>PHNK</h3>
+        <p>Discover an AI-powered platform where users can interact with AI, explore Jams, experiment with AI Agents and connect with new ideas.</p>
+        <a class="btn ghost" href="https://phnk.in/" target="_blank" rel="noopener noreferrer">Visit phnk.in ↗</a>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap foot">
+    <div><h3>IIMT Tech Hub</h3><p>IIMT University, 'O' Pocket, Ganga Nagar, Mawana Road, Meerut</p></div>
+    <div><h4>Bharat Uday enquiries</h4>
+      <p><a href="mailto:bharatuday@iimtu.edu.in">bharatuday@iimtu.edu.in</a><br>
+      <a href="tel:+919718897251">+91 9718897251</a><br><a href="tel:+919927078544">+91 9927078544</a></p></div>
+    <div><h4>Please note</h4><p>Event details can change. Confirm with the organiser before travelling or paying. All times are IST.</p></div>
+  </div>
+</footer>
+
+<dialog id="modal" aria-labelledby="mTitle"><button class="close" id="close" aria-label="Close">✕</button><div id="modalBody"></div></dialog>
+<noscript><p style="padding:20px">Please enable JavaScript to see the event listings.</p></noscript>
+<script src="events.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
