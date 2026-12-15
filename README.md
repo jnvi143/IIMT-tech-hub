@@ -1,13 +1,57 @@
-# IIMT Tech Hub
+ IIMT Tech Hub
 
-Open index.html in a browser. Plain HTML, CSS and JavaScript.
+IIMT Tech Hub is a web-based platform designed to bring college events and activities together in one place. It helps students explore upcoming events, access event information, and stay updated with important dates.
 
-- events.js: all event data (edit this to add or update events)
-- app.js: rendering, countdown, search, filters, popup
-- styles.css: design
-- assets/: posters
+ Features
 
-## Check before publishing
-1. Git Together date (4 vs 7 Dec). Once confirmed, update date, start, end and description, and remove dateUnverified.
-2. Google Cloud referral code (GDGC-IIMT vs GDGC-IIMTM) and its poster (not supplied).
-3. Replace posters with original files, same names.
+-  Event Listings: Explore upcoming college events in one place.
+-  Countdown Timer: Track the time remaining until an event.
+-  Search Functionality: Quickly find specific events.
+-  Event Filters: Filter events for easier navigation.
+-  Event Details: View event information through interactive popups.
+-  User-Friendly Interface: Simple and easy-to-use design.
+
+ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+ Project Structure
+
+IIMT-Tech-Hub/
+│
+├── assets/
+├── app.js
+├── events.js
+├── index.html
+├── README.md
+└── styles.css
+
+ How to Run the Project
+
+1. Download or clone this repository.
+2. Open the project folder in VS Code.
+3. Open "index.html" in your browser.
+4. Explore the available college events.
+
+ Project Objective
+
+The main objective of IIMT Tech Hub is to provide students with a centralized platform where they can easily discover college events and access important event-related information.
+
+ Future Improvements
+
+- Online event registration.
+- Student login and authentication.
+- Event notifications and reminders.
+- Admin panel for managing events.
+
+ Developed By
+
+Janvi Verma
+
+BCA | IIMT University
+
+---
+
+Built with ❤️ for the IIMT community.
