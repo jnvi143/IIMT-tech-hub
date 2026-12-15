@@ -1,4 +1,4 @@
-```javascript
+
 /* IIMT Tech Hub: all event data. Edit this file to add or update events.
    Dates are ISO with +05:30 (IST).
    start        : countdown target
@@ -130,4 +130,4 @@ const EVENTS = [
     poster:"quizoff.jpg", registration:"https://unstop.com/o/zftvex1"
   }
 ];
-```
+
