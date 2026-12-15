@@ -1,3 +1,4 @@
+```javascript
 /* IIMT Tech Hub: all event data. Edit this file to add or update events.
    Dates are ISO with +05:30 (IST).
    start        : countdown target
@@ -42,7 +43,7 @@ const EVENTS = [
     eligibility:"IIMT University students, external school students (Junior) and external UG/PG students (Senior). Teams of up to 4.",
     benefits:["Attractive prizes to be won."],
     extra:{ "Fees per team":FEST.fees.map(f=>f.join(": ")), "Rules":[...FEST.rules,...FEST.submission] },
-    poster:"assets/bharat-uday.jpg",
+    poster:"bharat-uday.jpg",
     registration:"https://docs.google.com/forms/d/e/1FAIpQLSczUvYj2XMhwq_0mlfjegZ3gGEH5-2IcXfpHgDfaMvWAvbopg/viewform"
   },
   {
@@ -56,7 +57,7 @@ const EVENTS = [
     description:"A deep dive into Adaption APIs, models and project building. Speaker: Bargav Jagatha, Member of Technical Staff, Adaption.",
     eligibility:"Not specified in the announcement.",
     benefits:["$500 Adaption Credits for every participant.","$100 cash prize for the best project.","Official Adaption certificate upon project submission."],
-    poster:"assets/adaption.jpg",
+    poster:"adaption.jpg",
     registration:"https://forms.gle/Fekw7sozDqaqC2XB6",
     secondary:{label:"Create Adaption account",url:"https://adaptionlabs.ai/app/auth/referral?ref=gdg"}
   },
@@ -87,7 +88,7 @@ const EVENTS = [
     eligibility:"Not specified in the announcement.",
     benefits:["No prizes announced."],
     extra:{"Topics":["Introduction to Git and GitHub","Version Control Systems","Git vs GitHub","Repositories","Commits, branches and merging","Git commands","Fork, Clone, Push, Pull and Pull Requests","README.md","Uploading projects from VS Code to GitHub"]},
-    poster:"assets/git-together.jpg", registration:"https://luma.com/8j3hk14t"
+    poster:"git-together.jpg", registration:"https://luma.com/8j3hk14t"
   },
   {
     id:"cloud",
@@ -126,6 +127,7 @@ const EVENTS = [
     description:"Think Fast. Prompt Smarter. Win Big! A quiz of 10 MCQs in 10 minutes.",
     eligibility:"Not specified in the announcement.",
     benefits:["₹23,000 prize pool.","Goodies, trophies and medals.",".xyz domains for the Top 50 participants.","Certificate of Achievement for the Top 100 participants.","Participation certificates for all participants."],
-    poster:"assets/quizoff.jpg", registration:"https://unstop.com/o/zftvex1"
+    poster:"quizoff.jpg", registration:"https://unstop.com/o/zftvex1"
   }
 ];
+```
