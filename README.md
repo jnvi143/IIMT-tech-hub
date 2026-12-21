@@ -1,4 +1,5 @@
  IIMT Tech Hub
+ live link:https://iimt-tech-hub.vercel.app/
 
 IIMT Tech Hub is a web-based platform designed to bring college events and activities together in one place. It helps students explore upcoming events, access event information, and stay updated with important dates.
 
@@ -49,6 +50,7 @@ The main objective of IIMT Tech Hub is to provide students with a centralized pl
  Developed By
 
 Janvi Verma
+
 
 BCA | IIMT University
 
